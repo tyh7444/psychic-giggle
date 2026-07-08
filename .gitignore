@@ -1,0 +1,57 @@
+# MATLAB
+*.m~*
+*.mat
+*.asv
+*.slxc
+*.slx~
+*.mlx~
+*.fig
+slprj/
+__pycache__/
+
+# 字符模板库（文件过多，不适合Git管理）
+字符模板(4020)/
+templates/
+
+# 测试输出
+test_plate.jpg
+test_car_scene.jpg
+test_car.jpg
+test_real.jpg
+*_test2.jpg
+test_char1.png
+char_segmentation_result.png
+char_segmentation_display.png
+plate_corrected.png
+teacher_photo_corrected.png
+segmented_chars/
+char_*.png
+debug_*.png
+debug_*.jpg
+
+# 测试用图片
+*.jpg
+*.png
+*.bmp
+!字符模板(4020)/*.jpg
+!字符模板(4020)/*.png
+!字符模板(4020)/*.bmp
+
+
+# 日志文件
+*.txt
+!known_plate.txt
+!requirements.txt
+
+# Claude配置
+.claude/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
